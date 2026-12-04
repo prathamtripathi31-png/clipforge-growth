@@ -1,6 +1,6 @@
 # ClipForge growth research
 
-Generated: 2026-12-03T07:44:27.661719+00:00
+Generated: 2026-12-04T01:39:33.260882+00:00
 
 Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
@@ -37,10 +37,10 @@ Titles only; no evidence these formats caused growth.
 
 ## Limits and source availability
 
-Successful text sources: 6/7.
+Successful text sources: 7/7.
 
 - Recommendations are editorial hypotheses, not proof of organic growth or promises of views.
 - TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.
 - Public feed titles do not establish retention, audience satisfaction, or causation.
 - No authenticated channel analytics are available to this key-free cloud researcher.
-- youtube: optional news search unavailable (HTTPError).
+- youtube: recent official news search returned no trusted items.
