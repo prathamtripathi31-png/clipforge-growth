@@ -1,6 +1,6 @@
 # ClipForge growth research
 
-Generated: 2026-12-04T14:59:43.393367+00:00
+Generated: 2026-12-05T08:41:20.603564+00:00
 
 Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
