@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:27:31.377638+00:00",
-  "expires_at": "2026-12-13T08:27:31.377638+00:00",
+  "generated_at": "2026-12-06T15:47:05.119592+00:00",
+  "expires_at": "2026-12-13T15:47:05.119592+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -42,6 +42,11 @@
         {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
           "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
+          "kind": "official_news_metadata"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PZ0xLQ01zZkJWN3hqVVNrR3pmdjM1VUNyTFFxTHhQMkpzMndTSDg4dVphcHl3RzdXNC0zODZyQnBOQnFwcEZJNHVpOUE?oc=5",
+          "title": "Newsroom - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
