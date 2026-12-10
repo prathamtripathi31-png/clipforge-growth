@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T14:58:12.557711+00:00",
-  "expires_at": "2026-12-17T14:58:12.557711+00:00",
+  "generated_at": "2026-12-10T23:01:46.562473+00:00",
+  "expires_at": "2026-12-17T23:01:46.562473+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -42,6 +42,11 @@
         {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
           "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
+          "kind": "official_news_metadata"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BemFuUkl5WTkzNnNuMjA2QllBemZvVlNtSzIzeWktMWxFN1pla1ZEWnYtUDNOR040dWY0LUx6cy1MNzJBY05YMXpTZk13NFJFSzJIZFdwQQ?oc=5",
+          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
