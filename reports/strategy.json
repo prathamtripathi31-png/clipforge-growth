@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:59:15.609305+00:00",
-  "expires_at": "2026-12-18T15:59:15.609305+00:00",
+  "generated_at": "2026-12-11T23:41:58.534500+00:00",
+  "expires_at": "2026-12-18T23:41:58.534500+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -45,7 +45,7 @@
           "kind": "official_news_metadata"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BemFuUkl5WTkzNnNuMjA2QllBemZvVlNtSzIzeWktMWxFN1pla1ZEWnYtUDNOR040dWY0LUx6cy1MNzJBY05YMXpTZk13NFJFSzJIZFdwQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5",
           "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
