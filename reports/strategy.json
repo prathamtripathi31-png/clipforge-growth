@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:41:58.534500+00:00",
-  "expires_at": "2026-12-18T23:41:58.534500+00:00",
+  "generated_at": "2026-12-12T15:16:08.435192+00:00",
+  "expires_at": "2026-12-19T15:16:08.435192+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -40,13 +40,13 @@
           "kind": "ad_guidance_hypothesis"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
-          "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5",
+          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5",
-          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
+          "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
