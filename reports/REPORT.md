@@ -1,6 +1,6 @@
 # ClipForge growth research
 
-Generated: 2026-12-14T15:08:55.210096+00:00
+Generated: 2026-12-15T02:04:30.977263+00:00
 
 Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
@@ -21,8 +21,9 @@ Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 - Hypothesis: Make the subject and stakes clear immediately.
 
 - [TikTok ad creative guidance](https://ads.tiktok.com/business/en/guides/what-is-ad-creative-guide) — ad_guidance_hypothesis
-- [TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BemFuUkl5WTkzNnNuMjA2QllBemZvVlNtSzIzeWktMWxFN1pla1ZEWnYtUDNOR040dWY0LUx6cy1MNzJBY05YMXpTZk13NFJFSzJIZFdwQQ?oc=5) — official_news_metadata
+- [TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Gb0p6enUxY1JnY1FydjczallObzJUdWFGTlNnWTNDUnZ2b2JEY2k5YVJZaWlvY1FULWhjOEgwa0hqMkhGLVlTdDZFNHF3ek1Cd19FSlJZYzkzZmE5Ujc0QkViXy05eHhlZ2c?oc=5) — official_news_metadata
 - [TikTok: Inspiring creativity, bringing joy, and enabling inclusive economic growth in a safe and positive environment across Southeast Asia - Newsroom | TikTok](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR05iZzRqLUJTNGRjbk1MYjFaTE1HX1phTGZiTmg0cW40RDhLNXlLMUhSUmU4S0w5UF9fWWJ1d0xxWktXVE9YckttT2UzRUt6aXBCaldrZF84UzNnTnRjU1JXeHQ5X1NmUVdGVTRRR3RFNTZpZWs0Y0JJRm03RTAydl9BZWlha3Vuc3RjV3VZRXVocWhfU05tc19abmRxTjJhMzh5M2RNb2xjYVdqSlc5S3pKM0YyLVJYUGxXbDBUR1RKN2RiaWZYX0JucVJGOFhweXJib1o1ZmZOa2gxOXRPWk1RXzAxUHdmX2JoblUwYVgwYXdtYllEc2hURE5BYnQ5NGhfZ1hR?oc=5) — official_news_metadata
+- [TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok](https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5) — official_news_metadata
 
 ## Public channel title observations
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:08:55.210096+00:00",
-  "expires_at": "2026-12-21T15:08:55.210096+00:00",
+  "generated_at": "2026-12-15T02:04:30.977263+00:00",
+  "expires_at": "2026-12-22T02:04:30.977263+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -40,13 +40,18 @@
           "kind": "ad_guidance_hypothesis"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BemFuUkl5WTkzNnNuMjA2QllBemZvVlNtSzIzeWktMWxFN1pla1ZEWnYtUDNOR040dWY0LUx6cy1MNzJBY05YMXpTZk13NFJFSzJIZFdwQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Gb0p6enUxY1JnY1FydjczallObzJUdWFGTlNnWTNDUnZ2b2JEY2k5YVJZaWlvY1FULWhjOEgwa0hqMkhGLVlTdDZFNHF3ek1Cd19FSlJZYzkzZmE5Ujc0QkViXy05eHhlZ2c?oc=5",
           "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPR05iZzRqLUJTNGRjbk1MYjFaTE1HX1phTGZiTmg0cW40RDhLNXlLMUhSUmU4S0w5UF9fWWJ1d0xxWktXVE9YckttT2UzRUt6aXBCaldrZF84UzNnTnRjU1JXeHQ5X1NmUVdGVTRRR3RFNTZpZWs0Y0JJRm03RTAydl9BZWlha3Vuc3RjV3VZRXVocWhfU05tc19abmRxTjJhMzh5M2RNb2xjYVdqSlc5S3pKM0YyLVJYUGxXbDBUR1RKN2RiaWZYX0JucVJGOFhweXJib1o1ZmZOa2gxOXRPWk1RXzAxUHdmX2JoblUwYVgwYXdtYllEc2hURE5BYnQ5NGhfZ1hR?oc=5",
           "title": "TikTok: Inspiring creativity, bringing joy, and enabling inclusive economic growth in a safe and positive environment across Southeast Asia - Newsroom | TikTok",
+          "kind": "official_news_metadata"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
+          "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
           "kind": "official_news_metadata"
         }
       ]
