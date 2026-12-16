@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:27:18.829423+00:00",
-  "expires_at": "2026-12-23T02:27:18.829423+00:00",
+  "generated_at": "2026-12-16T17:22:59.613886+00:00",
+  "expires_at": "2026-12-23T17:22:59.613886+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -47,11 +47,6 @@
         {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
           "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
-          "kind": "official_news_metadata"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaHBsdDFoY2JHT1IxV1FYV0tXQVdmamtfdHhnZ3NmdUNtSGhpa19zc3dNS0ZvVmJIZ3VKN1M0MXdkYUU2NGNMYU84TjhqaWhvOFlNN0tCdUwwTFhRajJBMGxpdlNwcXR4ZUlDSGxiRWZCaGxlX09CZjgtYTlsZnBOd0NzZ05FRTg3a2hiWTFmcVFCdnJUb2dDVlNsS2N2X1lWcm04ZXJ5Q2RJX3FGNVJka0RhYWpLVGpDZVItWlh1M3g3UFBmcVl5Y3drX04tTHh4VzJvTUZuZXJUejZHcEQ4ZndGbV8zaHoxcW1vUEdvdWRtVk5HcTBRNTd5LUJJemVlWjJ0OE1IU0stZw?oc=5",
-          "title": "TikTok: Inspiring creativity, bringing joy, and enabling inclusive economic growth in a safe and positive environment across Southeast Asia - Newsroom | TikTok",
           "kind": "official_news_metadata"
         }
       ]
