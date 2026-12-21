@@ -1,6 +1,6 @@
 # ClipForge growth research
 
-Generated: 2026-12-20T12:34:02.570574+00:00
+Generated: 2026-12-21T06:43:44.769299+00:00
 
 Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
@@ -22,25 +22,17 @@ Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
 - [TikTok ad creative guidance](https://ads.tiktok.com/business/en/guides/what-is-ad-creative-guide) — ad_guidance_hypothesis
 - [TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Gb0p6enUxY1JnY1FydjczallObzJUdWFGTlNnWTNDUnZ2b2JEY2k5YVJZaWlvY1FULWhjOEgwa0hqMkhGLVlTdDZFNHF3ek1Cd19FSlJZYzkzZmE5Ujc0QkViXy05eHhlZ2c?oc=5) — official_news_metadata
+- [Tips &amp; Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUJWYlJfdl9lUFdiMEo3WjdkcFFOdHExWERBQ05Sb1ZaQmJLMEFnY1kxRkdhaU9sZVJwZkIzaThja2FwS211dU92bnNuSi1ralB6elp1RmhWdEUxV2VJMnpiSWpuV0d5X1ZmUzdkUEdZc19RQXUzZkRfU2NlUmpTUG4xS29FM3FtZGpLY0lNcWxUYm8wU3JF?oc=5) — official_news_metadata
 - [Newsroom - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PZ0xLQ01zZkJWN3hqVVNrR3pmdjM1VUNyTFFxTHhQMkpzMndTSDg4dVphcHl3RzdXNC0zODZyQnBOQnFwcEZJNHVpOUE?oc=5) — official_news_metadata
 - [TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok](https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5) — official_news_metadata
 
-## Public channel title observations
-
-Titles only; no evidence these formats caused growth.
-
-- Blocked Highway Getaway in GTA 6
-- No-deposit robbery challenge in GTA 6
-- NPCs rob the bank simultaneously in GTA 6
-- Risking the airport ramp in GTA 6
-- Train scene ends with 'I lose everything'
-
 ## Limits and source availability
 
-Successful text sources: 7/7.
+Successful text sources: 6/7.
 
 - Recommendations are editorial hypotheses, not proof of organic growth or promises of views.
 - TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.
 - Public feed titles do not establish retention, audience satisfaction, or causation.
 - No authenticated channel analytics are available to this key-free cloud researcher.
 - youtube: recent official news search returned no trusted items.
+- Optional public YouTube feed unavailable (HTTPError).
