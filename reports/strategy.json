@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:42:33.913472+00:00",
-  "expires_at": "2026-12-28T15:42:33.913472+00:00",
+  "generated_at": "2026-12-22T07:14:20.302890+00:00",
+  "expires_at": "2026-12-29T07:14:20.302890+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -45,7 +45,7 @@
           "kind": "official_news_metadata"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUJWYlJfdl9lUFdiMEo3WjdkcFFOdHExWERBQ05Sb1ZaQmJLMEFnY1kxRkdhaU9sZVJwZkIzaThja2FwS211dU92bnNuSi1ralB6elp1RmhWdEUxV2VJMnpiSWpuV0d5X1ZmUzdkUEdZc19RQXUzZkRfU2NlUmpTUG4xS29FM3FtZGpLY0lNcWxUYm8wU3JF?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaGFJM1UtQUlxRjMxY25MSmpLWGF1T0dMY2ZGdW5Mb1RyRHFZb1dnZHVhRFR4a3QtRGdIMjZGSV95aGJsM3ZUR0JTMmhJZ3p4U1I2TEZMNVFXRFJkNjB3SUtMN0dWcllYck5nMmhBVzVZWmNOS3ZNaTU1aTRWSlJLaDNPU0pmdk42ajFOZFNkUjFKdUJfc25HUWV3WTBoS0k?oc=5",
           "title": "Tips & Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
@@ -64,7 +64,7 @@
   },
   "research": {
     "sources_checked": 7,
-    "sources_ok": 7,
+    "sources_ok": 6,
     "queries": [
       "site:blog.youtube Shorts audience retention creator tips when:30d",
       "site:newsroom.tiktok.com creator content audience tips when:30d"
@@ -74,7 +74,8 @@
       "TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.",
       "Public feed titles do not establish retention, audience satisfaction, or causation.",
       "No authenticated channel analytics are available to this key-free cloud researcher.",
-      "youtube: recent official news search returned no trusted items."
+      "youtube: recent official news search returned no trusted items.",
+      "Optional public YouTube feed unavailable (HTTPError)."
     ]
   }
 }
