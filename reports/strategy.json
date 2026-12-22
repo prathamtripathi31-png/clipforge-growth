@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:14:20.302890+00:00",
-  "expires_at": "2026-12-29T07:14:20.302890+00:00",
+  "generated_at": "2026-12-22T14:17:49.158001+00:00",
+  "expires_at": "2026-12-29T14:17:49.158001+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -45,8 +45,13 @@
           "kind": "official_news_metadata"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaGFJM1UtQUlxRjMxY25MSmpLWGF1T0dMY2ZGdW5Mb1RyRHFZb1dnZHVhRFR4a3QtRGdIMjZGSV95aGJsM3ZUR0JTMmhJZ3p4U1I2TEZMNVFXRFJkNjB3SUtMN0dWcllYck5nMmhBVzVZWmNOS3ZNaTU1aTRWSlJLaDNPU0pmdk42ajFOZFNkUjFKdUJfc25HUWV3WTBoS0k?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWFxNUp5c0dHbFlOX3pEaFRFSGV4MWVQajVfRHVXdE5fYWROV2VhQmFlUUtacms3SlIta2k4Q28zRmdlZjYteHlvbkIyYnAxTzU3dnVhWWh4Qk5JbW1rRFNzTk9KZzlQOVBZUng1NmtZb2xLQ2RFMnJJcUlpc1lVTzYzQUdJMVZMVTh6OTYxVGZFai1VOXpXYUtSUW00U280NVE?oc=5",
           "title": "Tips & Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok",
+          "kind": "official_news_metadata"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5",
+          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
@@ -64,7 +69,7 @@
   },
   "research": {
     "sources_checked": 7,
-    "sources_ok": 6,
+    "sources_ok": 7,
     "queries": [
       "site:blog.youtube Shorts audience retention creator tips when:30d",
       "site:newsroom.tiktok.com creator content audience tips when:30d"
@@ -74,8 +79,7 @@
       "TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.",
       "Public feed titles do not establish retention, audience satisfaction, or causation.",
       "No authenticated channel analytics are available to this key-free cloud researcher.",
-      "youtube: recent official news search returned no trusted items.",
-      "Optional public YouTube feed unavailable (HTTPError)."
+      "youtube: recent official news search returned no trusted items."
     ]
   }
 }
