@@ -1,6 +1,6 @@
 # ClipForge growth research
 
-Generated: 2026-12-23T06:49:22.327609+00:00
+Generated: 2026-12-23T13:59:00.920286+00:00
 
 Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
@@ -27,13 +27,22 @@ Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 - [Newsroom - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PZ0xLQ01zZkJWN3hqVVNrR3pmdjM1VUNyTFFxTHhQMkpzMndTSDg4dVphcHl3RzdXNC0zODZyQnBOQnFwcEZJNHVpOUE?oc=5) — official_news_metadata
 - [TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok](https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5) — official_news_metadata
 
+## Public channel title observations
+
+Titles only; no evidence these formats caused growth.
+
+- Blocked Highway Getaway in GTA 6
+- No-deposit robbery challenge in GTA 6
+- NPCs rob the bank simultaneously in GTA 6
+- Risking the airport ramp in GTA 6
+- Train scene ends with 'I lose everything'
+
 ## Limits and source availability
 
-Successful text sources: 6/7.
+Successful text sources: 7/7.
 
 - Recommendations are editorial hypotheses, not proof of organic growth or promises of views.
 - TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.
 - Public feed titles do not establish retention, audience satisfaction, or causation.
 - No authenticated channel analytics are available to this key-free cloud researcher.
 - youtube: recent official news search returned no trusted items.
-- Optional public YouTube feed unavailable (HTTPError).
