@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:02:06.361537+00:00",
-  "expires_at": "2026-12-31T14:02:06.361537+00:00",
+  "generated_at": "2026-12-25T07:17:59.607575+00:00",
+  "expires_at": "2027-01-01T07:17:59.607575+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -55,11 +55,6 @@
           "kind": "official_news_metadata"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PZ0xLQ01zZkJWN3hqVVNrR3pmdjM1VUNyTFFxTHhQMkpzMndTSDg4dVphcHl3RzdXNC0zODZyQnBOQnFwcEZJNHVpOUE?oc=5",
-          "title": "Newsroom - Newsroom | TikTok",
-          "kind": "official_news_metadata"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5",
           "title": "TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok",
           "kind": "official_news_metadata"
@@ -69,7 +64,7 @@
   },
   "research": {
     "sources_checked": 7,
-    "sources_ok": 7,
+    "sources_ok": 6,
     "queries": [
       "site:blog.youtube Shorts audience retention creator tips when:30d",
       "site:newsroom.tiktok.com creator content audience tips when:30d"
@@ -79,7 +74,8 @@
       "TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.",
       "Public feed titles do not establish retention, audience satisfaction, or causation.",
       "No authenticated channel analytics are available to this key-free cloud researcher.",
-      "youtube: recent official news search returned no trusted items."
+      "youtube: recent official news search returned no trusted items.",
+      "Optional public YouTube feed unavailable (HTTPError)."
     ]
   }
 }
