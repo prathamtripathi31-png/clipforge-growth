@@ -1,25 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:55:11.191696+00:00",
-  "expires_at": "2027-01-02T06:55:11.191696+00:00",
+  "generated_at": "2026-12-26T13:23:47.265959+00:00",
+  "expires_at": "2027-01-02T13:23:47.265959+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
         "yt_one_clear_idea",
-        "yt_open_on_payoff",
-        "yt_specific_title"
+        "yt_open_on_payoff"
       ],
       "evidence": [
-        {
-          "url": "https://support.google.com/youtube/answer/16559650?hl=en",
-          "title": "YouTube Shorts content tips",
-          "kind": "official_guidance"
-        },
-        {
-          "url": "https://support.google.com/youtube/answer/12942217?hl=en",
-          "title": "YouTube Shorts analytics tips",
-          "kind": "official_guidance"
-        },
         {
           "url": "https://blog.youtube/creator-and-artist-stories/youtube-shorts-deep-dive/",
           "title": "YouTube Shorts deep dive: hooks and mini stories",
@@ -74,8 +63,9 @@
       "TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.",
       "Public feed titles do not establish retention, audience satisfaction, or causation.",
       "No authenticated channel analytics are available to this key-free cloud researcher.",
-      "youtube: optional news search unavailable (HTTPError).",
-      "Optional public YouTube feed unavailable (HTTPError)."
+      "youtube: official guidance unavailable (ValueError).",
+      "youtube: official guidance unavailable (ValueError).",
+      "youtube: recent official news search returned no trusted items."
     ]
   }
 }
