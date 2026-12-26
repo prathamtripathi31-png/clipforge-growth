@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:59:22.530770+00:00",
-  "expires_at": "2027-01-01T13:59:22.530770+00:00",
+  "generated_at": "2026-12-26T06:55:11.191696+00:00",
+  "expires_at": "2027-01-02T06:55:11.191696+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -64,7 +64,7 @@
   },
   "research": {
     "sources_checked": 7,
-    "sources_ok": 7,
+    "sources_ok": 5,
     "queries": [
       "site:blog.youtube Shorts audience retention creator tips when:30d",
       "site:newsroom.tiktok.com creator content audience tips when:30d"
@@ -74,7 +74,8 @@
       "TikTok ad guidance is ad-derived; test its relevance to organic gaming clips cautiously.",
       "Public feed titles do not establish retention, audience satisfaction, or causation.",
       "No authenticated channel analytics are available to this key-free cloud researcher.",
-      "youtube: recent official news search returned no trusted items."
+      "youtube: optional news search unavailable (HTTPError).",
+      "Optional public YouTube feed unavailable (HTTPError)."
     ]
   }
 }
