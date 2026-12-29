@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:51:20.800953+00:00",
-  "expires_at": "2027-01-05T07:51:20.800953+00:00",
+  "generated_at": "2026-12-29T15:11:31.526840+00:00",
+  "expires_at": "2027-01-05T15:11:31.526840+00:00",
   "platforms": {
     "youtube": {
       "tactics": [
@@ -40,13 +40,13 @@
           "kind": "ad_guidance_hypothesis"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWFxNUp5c0dHbFlOX3pEaFRFSGV4MWVQajVfRHVXdE5fYWROV2VhQmFlUUtacms3SlIta2k4Q28zRmdlZjYteHlvbkIyYnAxTzU3dnVhWWh4Qk5JbW1rRFNzTk9KZzlQOVBZUng1NmtZb2xLQ2RFMnJJcUlpc1lVTzYzQUdJMVZMVTh6OTYxVGZFai1VOXpXYUtSUW00U280NVE?oc=5",
-          "title": "Tips & Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5",
+          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5",
-          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWFxNUp5c0dHbFlOX3pEaFRFSGV4MWVQajVfRHVXdE5fYWROV2VhQmFlUUtacms3SlIta2k4Q28zRmdlZjYteHlvbkIyYnAxTzU3dnVhWWh4Qk5JbW1rRFNzTk9KZzlQOVBZUng1NmtZb2xLQ2RFMnJJcUlpc1lVTzYzQUdJMVZMVTh6OTYxVGZFai1VOXpXYUtSUW00U280NVE?oc=5",
+          "title": "Tips & Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok",
           "kind": "official_news_metadata"
         },
         {

@@ -1,6 +1,6 @@
 # ClipForge growth research
 
-Generated: 2026-12-29T07:51:20.800953+00:00
+Generated: 2026-12-29T15:11:31.526840+00:00
 
 Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 
@@ -21,8 +21,8 @@ Runs on a cloud runner. No videos, credentials, or raw pages are stored.
 - Hypothesis: Make the subject and stakes clear immediately.
 
 - [TikTok ad creative guidance](https://ads.tiktok.com/business/en/guides/what-is-ad-creative-guide) — ad_guidance_hypothesis
-- [Tips &amp; Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWFxNUp5c0dHbFlOX3pEaFRFSGV4MWVQajVfRHVXdE5fYWROV2VhQmFlUUtacms3SlIta2k4Q28zRmdlZjYteHlvbkIyYnAxTzU3dnVhWWh4Qk5JbW1rRFNzTk9KZzlQOVBZUng1NmtZb2xLQ2RFMnJJcUlpc1lVTzYzQUdJMVZMVTh6OTYxVGZFai1VOXpXYUtSUW00U280NVE?oc=5) — official_news_metadata
 - [TikTok Next 2027: The Cultural Forces Shaping What Comes Next - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQnJMTzFlTk5CbE5yOEFsQlVMbFVnTjVFUnR4U2taUjZIaFk3RGoyUHp1YmR1dGc2YlhuTjRDU2Y5NUJhcURnaFMzX0lhN1lockFkc2F1am81S2NTbUYyWHNvSHlsMWxXNmc?oc=5) — official_news_metadata
+- [Tips &amp; Tricks: Your Guide to a Little Extra Holiday Magic on TikTok - Newsroom | TikTok](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWFxNUp5c0dHbFlOX3pEaFRFSGV4MWVQajVfRHVXdE5fYWROV2VhQmFlUUtacms3SlIta2k4Q28zRmdlZjYteHlvbkIyYnAxTzU3dnVhWWh4Qk5JbW1rRFNzTk9KZzlQOVBZUng1NmtZb2xLQ2RFMnJJcUlpc1lVTzYzQUdJMVZMVTh6OTYxVGZFai1VOXpXYUtSUW00U280NVE?oc=5) — official_news_metadata
 - [TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators - Newsroom | TikTok](https://news.google.com/rss/articles/CBMieEFVX3lxTE85RDJhTEZ3ZXA0VEMyR2R3ZXduRkdUUWVDTFppTkZYTWhLeVI4QXQ3NnVWNGxPU01tMXd1cVk4bERCc2hrRWlkbklxU04ySWxENDhHSGk0ZGFEMUw3MDIxVFhpT0dkWlZWdHpYYVlObk9CM2FaTVpIVw?oc=5) — official_news_metadata
 
 ## Public channel title observations
